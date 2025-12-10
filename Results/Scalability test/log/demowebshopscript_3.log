@@ -1,0 +1,10 @@
+Start auto log messages stack - Iteration 3.	[MsgId: MMSG-10545]
+Search.c(44): Warning -27794: Could not resolve address of host s7.addthis.com  	[MsgId: MWAR-27794]
+Search.c(44): web_url("build-your-cheap-own-computer") highest severity level was "warning", 81752 body bytes, 2690 header bytes  	[MsgId: MMSG-26388]
+Search.c(54): web_custom_request("upload_2") started  	[MsgId: MMSG-26355]
+Search.c(54): Connection to beacons.gcp.gvt2.com:443 closed after being inactive for 73 seconds, exceeding the "HTTP Keep-Alive timeout" Runtime Setting (60 seconds). URL="[None]"  	[MsgId: MMSG-27647]
+Search.c(54): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Search.c(54): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+Search.c(54): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+

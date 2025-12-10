@@ -1,0 +1,12 @@
+POST /register HTTP/1.1
+Content-Type: application/x-www-form-urlencoded
+Referer: https://demowebshop.tricentis.com/register
+Accept-Language: en-GB,en;q=0.9
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Accept: */*
+Connection: Keep-Alive
+Host: demowebshop.tricentis.com
+Cookie: Nop.customer=a254caea-7ae3-4769-8ee0-e487d1360a60; ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __RequestVerificationToken=bip2O2-ePIFBDQ5iKsvFDuK7YyNPlQcgvEC7DI8Nu2RqVrzGkUb6egdezpaxA6qwBAX0HIyzpnumJY2RqdZhI768iGgyftwrquSUUelhl_o1
+Content-Length: 266
+

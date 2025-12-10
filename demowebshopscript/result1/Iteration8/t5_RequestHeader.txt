@@ -1,0 +1,10 @@
+GET /logout HTTP/1.1
+Referer: https://demowebshop.tricentis.com/
+Accept-Language: en-GB,en;q=0.9
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Accept: */*
+Connection: Keep-Alive
+Host: demowebshop.tricentis.com
+Cookie: Nop.customer=178e51bb-baad-42e6-aa55-6f23a5dc174c; ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __RequestVerificationToken=6fhJuemhMB74lPUPpMZ5kk6Qrfr0UFKL_zM6VqtxfymtXyIUlqtBqwKtG-NWr8p5lvREtq6GhZE8HrnAnonVEcS7omPdiW8ZvlCaLo1xOrE1
+

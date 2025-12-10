@@ -1,0 +1,10 @@
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Starting action Register.	[MsgId: MMSG-15919]
+Register.c(4): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Register.c(4): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Register.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+Register.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+Register.c(9): web_url("demowebshop.tricentis.com") started  	[MsgId: MMSG-26355]
+Register.c(9): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+

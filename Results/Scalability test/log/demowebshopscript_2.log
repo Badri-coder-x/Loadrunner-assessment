@@ -1,0 +1,13 @@
+Start auto log messages stack - Iteration 2.	[MsgId: MMSG-10545]
+Login.c(21): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(21): web_submit_data("login_2") was successful, 22631 body bytes, 369 header bytes  	[MsgId: MMSG-26386]
+Login.c(36): Notify: Transaction "Login" ended with a "Pass" status (Duration: 24.8855 Think Time: 14.0118).	[MsgId: MMSG-16872]
+Ending action Login.	[MsgId: MMSG-15918]
+Starting action Search.	[MsgId: MMSG-15919]
+Search.c(4): Notify: Transaction "Search" started.	[MsgId: MMSG-16999]
+Search.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+Search.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+Search.c(9): web_url("search") started  	[MsgId: MMSG-26355]
+Search.c(9): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/search?q=s"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+

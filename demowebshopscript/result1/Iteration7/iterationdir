@@ -1,0 +1,10 @@
+[Search]
+SnapshotIndex=I7_Search
+[Logout]
+SnapshotIndex=I7_Logout
+[Register]
+SnapshotIndex=I7_Register
+[AddToCart]
+SnapshotIndex=I7_AddToCart
+[Login]
+SnapshotIndex=I7_Login

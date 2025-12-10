@@ -1,0 +1,12 @@
+POST /cart HTTP/1.1
+Content-Type: multipart/form-data; boundary=---------------------------7d025e2b16b064e
+Referer: https://demowebshop.tricentis.com/cart
+Accept-Language: en-GB,en;q=0.9
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Accept: */*
+Connection: Keep-Alive
+Host: demowebshop.tricentis.com
+Cookie: Nop.customer=1185aba7-8663-4780-99dd-b30f978de0e3; ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __RequestVerificationToken=cg9fBq94GUsnzGdAX8ngt-4-JeQPH1rx_NWfB-rK9hkCIu9g_kEkaeH95XBw3jlRw-GmWTqLeTcjj2LjVqqIYSAd6B32q3HqAHPofXRRPNQ1; ASP.NET_SessionId=jyeez2s1eh4rgf5vl1choub3; NopCommerce.RecentlyViewedProducts=RecentlyViewedProductIds=72
+Content-Length: 903
+

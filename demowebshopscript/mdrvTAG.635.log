@@ -1,0 +1,87 @@
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Register.c(55): Resource "https://demowebshop.tricentis.com/Scripts/public.common.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Register.c(55): Resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Register.c(55): Resource "https://demowebshop.tricentis.com/Plugins/Widgets.NivoSlider/Scripts/jquery.nivo.slider.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Register.c(55): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Register.c(55): ssl_handle_status encounter error : SSL_ERROR_SYSCALL, error id : 0  	[MsgId: MMSG-26000]
+Register.c(55): Error -27776: [GENERAL_MSG_CAT_SSL_ERROR]read to host "demowebshop.tricentis.com" failed: [10054] Connection reset by peer
+This is probably because the SSL protocol version is not supported. Try switching the TLS/SSL version using "web_set_sockets_option" API.  	[MsgId: MERR-27776]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000201_build-your-own-expensive-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000204_simple-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): web_url("logout") was successful, 35039 body bytes, 942 header bytes  	[MsgId: MMSG-26386]
+Logout.c(19): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Logout.c(19): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Logout.c(21): web_custom_request("upload") started  	[MsgId: MMSG-26355]
+Logout.c(21): Error -27760: Request "https://beacons.gcp.gvt2.com/domainreliability/upload" failed  	[MsgId: MERR-27760]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000201_build-your-own-expensive-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000204_simple-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): web_url("logout") was successful, 35039 body bytes, 942 header bytes  	[MsgId: MMSG-26386]
+Logout.c(19): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Logout.c(19): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Logout.c(21): web_custom_request("upload") started  	[MsgId: MMSG-26355]
+Logout.c(21): Error -27760: Request "https://beacons.gcp.gvt2.com/domainreliability/upload" failed  	[MsgId: MERR-27760]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/Scripts/public.common.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/Plugins/Widgets.NivoSlider/Scripts/jquery.nivo.slider.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Register.c(9): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000172_build-your-own-cheap-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+Register.c(9): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000031_build-your-own-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+Register.c(9): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000201_build-your-own-expensive-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+Register.c(9): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000204_simple-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+Register.c(9): Error -27720: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/content/images/thumbs/0000215.png". Set the "Step Timeout caused by resources is a warning" Runtime Setting to Yes/No to have this message as a warning/error, respectively  	[MsgId: MERR-27720]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Starting action Register.	[MsgId: MMSG-15919]
+Register.c(4): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Register.c(4): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Register.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+Register.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+Register.c(9): web_url("demowebshop.tricentis.com") started  	[MsgId: MMSG-26355]
+Register.c(9): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 2.	[MsgId: MMSG-10545]
+Login.c(21): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(21): web_submit_data("login_2") was successful, 22631 body bytes, 369 header bytes  	[MsgId: MMSG-26386]
+Login.c(36): Notify: Transaction "Login" ended with a "Pass" status (Duration: 24.8855 Think Time: 14.0118).	[MsgId: MMSG-16872]
+Ending action Login.	[MsgId: MMSG-15918]
+Starting action Search.	[MsgId: MMSG-15919]
+Search.c(4): Notify: Transaction "Search" started.	[MsgId: MMSG-16999]
+Search.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+Search.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+Search.c(9): web_url("search") started  	[MsgId: MMSG-26355]
+Search.c(9): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/search?q=s"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 3.	[MsgId: MMSG-10545]
+Search.c(44): Warning -27794: Could not resolve address of host s7.addthis.com  	[MsgId: MWAR-27794]
+Search.c(44): web_url("build-your-cheap-own-computer") highest severity level was "warning", 81752 body bytes, 2690 header bytes  	[MsgId: MMSG-26388]
+Search.c(54): web_custom_request("upload_2") started  	[MsgId: MMSG-26355]
+Search.c(54): Connection to beacons.gcp.gvt2.com:443 closed after being inactive for 73 seconds, exceeding the "HTTP Keep-Alive timeout" Runtime Setting (60 seconds). URL="[None]"  	[MsgId: MMSG-27647]
+Search.c(54): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Search.c(54): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+Search.c(54): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+

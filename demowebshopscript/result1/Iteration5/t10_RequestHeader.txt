@@ -1,0 +1,10 @@
+GET /search?q=computer HTTP/1.1
+Referer: https://demowebshop.tricentis.com/search?q=s
+Accept-Language: en-GB,en;q=0.9
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Accept: */*
+Connection: Keep-Alive
+Host: demowebshop.tricentis.com
+Cookie: Nop.customer=dd49cbbb-5842-4f74-993a-e6b9e29718fb; ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __RequestVerificationToken=7CLtM69bZd5gpNZwC0zK3Eg7OX2O99O1NFioePF306iy4icKQLa06XpbFof6UxNqfc7MT2m66R_S6UVxyyL1qA7weeb3iVK5RLl9EGP4TT81; ASP.NET_SessionId=4ptzdwitmyct0fksr4e5ebu5
+

@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Content-Length: 9988
+Content-Type: text/html; charset=utf-8
+Date: Wed, 10 Dec 2025 09:48:14 GMT
+Server: Microsoft-IIS/10.0
+Cache-Control: private
+Content-Encoding: gzip
+Set-Cookie: Nop.customer=1185aba7-8663-4780-99dd-b30f978de0e3; expires=Thu, 10-Dec-2026 09:48:15 GMT; path=/; HttpOnly
+Set-Cookie: Nop.customer=1185aba7-8663-4780-99dd-b30f978de0e3; expires=Thu, 10-Dec-2026 09:48:15 GMT; path=/; HttpOnly
+Set-Cookie: NopCommerce.RecentlyViewedProducts=RecentlyViewedProductIds=72; expires=Sat, 20-Dec-2025 09:48:15 GMT; path=/; HttpOnly
+Vary: Accept-Encoding
+X-AspNetMvc-Version: 5.2
+X-AspNet-Version: 4.0.30319
+X-Powered-By: ASP.NET
+

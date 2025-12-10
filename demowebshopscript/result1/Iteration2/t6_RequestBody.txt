@@ -1,0 +1,6 @@
+"{"entries":[{"http_response_code":200,"network_changed":false,"protocol":"HTTPS","request_age_"
+"ms":67925,"request_elapsed_ms":1921,"sample_rate":0.05,"server_ip":"142.250.77.104:443","statu"
+"s":"ok","url":"https://ssl.google-analytics.com/ga.js","was_proxied":false},{"http_response_co"
+"de":200,"network_changed":false,"protocol":"HTTPS","request_age_ms":65722,"request_elapsed_ms""
+":467,"sample_rate":0.05,"server_ip":"142.250.77.104:443","status":"ok","url":"https://ssl.goog"
+"le-analytics.com/","was_proxied":false}],"reporter":"chrome"}"

@@ -1,0 +1,10 @@
+GET /catalog/searchtermautocomplete?term=computer HTTP/1.1
+Referer: https://demowebshop.tricentis.com/search?q=s
+Accept-Language: en-GB,en;q=0.9
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+Accept: */*
+Connection: Keep-Alive
+Host: demowebshop.tricentis.com
+Cookie: Nop.customer=6f5e41f5-53ba-4df7-b8f4-a28aca0e0f2e; ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __RequestVerificationToken=j9Wm3woFN3YpD1t2ENbxXFJugLcVXQgM__ipVct3vGzXK6C5zP9ALHFEs4KlnnPR3Hz7Y5yWhkrXdmSUr-fB3OBSNakFuafo_MyBxocBh401; ASP.NET_SessionId=gqqanqrkazwzayw5mbrlvc2d
+

@@ -1,0 +1,15 @@
+HTTP/2.0 200
+Status: 200
+report-to: {"group":"ntbdioescrec:47:0","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/scaffolding/ntbdioescrec:47:0"}],}
+nel: {"failure_fraction":1,"include_subdomains":false,"max_age":300,"report_to":"nel","success_fraction":0.25}
+location: https://e2c26.gcp.gvt2.com/nel/
+content-type: application/javascript; charset=utf-8
+content-security-policy-report-only: script-src 'none'; form-action 'none'; frame-src 'none'; report-uri https://csp.withgoogle.com/csp/scaffolding/ntbdioescrec:47:0
+cross-origin-opener-policy-report-only: same-origin; report-to=ntbdioescrec:47:0
+date: Wed, 10 Dec 2025 09:50:33 GMT
+server: Domain Reliability Server
+content-length: 0
+x-xss-protection: 0
+x-frame-options: SAMEORIGIN
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

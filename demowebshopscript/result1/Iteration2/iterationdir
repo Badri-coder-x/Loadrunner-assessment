@@ -1,0 +1,10 @@
+[Search]
+SnapshotIndex=I2_Search
+[Logout]
+SnapshotIndex=I2_Logout
+[Register]
+SnapshotIndex=I2_Register
+[AddToCart]
+SnapshotIndex=I2_AddToCart
+[Login]
+SnapshotIndex=I2_Login

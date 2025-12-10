@@ -1,0 +1,10 @@
+[Search]
+SnapshotIndex=I3_Search
+[Logout]
+SnapshotIndex=I3_Logout
+[Register]
+SnapshotIndex=I3_Register
+[AddToCart]
+SnapshotIndex=I3_AddToCart
+[Login]
+SnapshotIndex=I3_Login

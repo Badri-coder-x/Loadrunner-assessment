@@ -1,0 +1,156 @@
+[
+    {
+        "actionName": "Register",
+        "steps": [
+            {
+                "stepId": "STEP127",
+                "stepName": "Url: demowebshop.tricentis.com",
+                "infFile": "t1.inf",
+                "time": 1765355913212
+            },
+            {
+                "stepId": "STEP128",
+                "stepName": "Url: Register",
+                "infFile": "t2.inf",
+                "time": 1765355914848
+            },
+            {
+                "stepId": "STEP129",
+                "stepName": "Submit Data: register",
+                "infFile": "t3.inf",
+                "time": 1765355915460
+            },
+            {
+                "stepId": "STEP130",
+                "stepName": "Url: Tricentis Demo Web Shop",
+                "infFile": "t4.inf",
+                "time": 1765355916184
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Register",
+                "rawStartTime": 1765355913252,
+                "rawEndTime": 1765355916200,
+                "thinkTime": 0.0,
+                "wastedTime": 0.10616779327392578
+            }
+        ]
+    },
+    {
+        "actionName": "Logout",
+        "steps": [
+            {
+                "stepId": "STEP131",
+                "stepName": "Url: logout",
+                "infFile": "t5.inf",
+                "time": 1765355917037
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Logout",
+                "rawStartTime": 1765355916231,
+                "rawEndTime": 1765355917353,
+                "thinkTime": 0.0,
+                "wastedTime": 0.06521201133728028
+            }
+        ]
+    },
+    {
+        "actionName": "Login",
+        "steps": [
+            {
+                "stepId": "STEP132",
+                "stepName": "Url: login",
+                "infFile": "t7.inf",
+                "time": 1765355917902
+            },
+            {
+                "stepId": "STEP133",
+                "stepName": "Submit Data: login_2",
+                "infFile": "t8.inf",
+                "time": 1765355918353
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Login",
+                "rawStartTime": 1765355917384,
+                "rawEndTime": 1765355918369,
+                "thinkTime": 0.0,
+                "wastedTime": 0.06351089477539063
+            }
+        ]
+    },
+    {
+        "actionName": "Search",
+        "steps": [
+            {
+                "stepId": "STEP134",
+                "stepName": "Url: search",
+                "infFile": "t9.inf",
+                "time": 1765355919127
+            },
+            {
+                "stepId": "STEP135",
+                "stepName": "Submit Data: search_2",
+                "infFile": "t10.inf",
+                "time": 1765355919908
+            },
+            {
+                "stepId": "STEP136",
+                "stepName": "Url: searchtermautocomplete",
+                "infFile": "t11.inf",
+                "time": 1765355920757
+            },
+            {
+                "stepId": "STEP137",
+                "stepName": "Url: build-your-cheap-own-computer",
+                "infFile": "t12.inf",
+                "time": 1765355921986
+            },
+            {
+                "stepId": "STEP138",
+                "stepName": "Submit Data: 1",
+                "infFile": "t14.inf",
+                "time": 1765355922634
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Search",
+                "rawStartTime": 1765355918400,
+                "rawEndTime": 1765355922642,
+                "thinkTime": 0.0,
+                "wastedTime": 0.2172410488128662
+            }
+        ]
+    },
+    {
+        "actionName": "AddToCart",
+        "steps": [
+            {
+                "stepId": "STEP139",
+                "stepName": "Url: cart",
+                "infFile": "t15.inf",
+                "time": 1765355925224
+            },
+            {
+                "stepId": "STEP140",
+                "stepName": "Submit Data: cart_2",
+                "infFile": "t16.inf",
+                "time": 1765355926660
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Addtocart",
+                "rawStartTime": 1765355922675,
+                "rawEndTime": 1765355926664,
+                "thinkTime": 0.0,
+                "wastedTime": 0.0720818042755127
+            }
+        ]
+    }
+]

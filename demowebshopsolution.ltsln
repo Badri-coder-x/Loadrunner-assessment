@@ -1,0 +1,24 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+# SharpDevelop 4.1.3.0
+Project("CAFCC270-BEF5-4B14-BF1B-CA458E5301E2") = "demowebshopscript", "demowebshopscript\demowebshopscript.usr", "CAFCC270-BEF5-4B14-BF1B-CA458E5301E2"
+	ProjectSection(CustomLoading) = Data
+		Token = PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8UGVyc2lzdGVuY2VUb2tlbj4NCiAgPExvYWREYXRhPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRGVza3RvcFxMb2FkUnVubmVyIEFzc2Vzc21lbnRcZGVtb3dlYnNob3BzY3JpcHRcZGVtb3dlYnNob3BzY3JpcHQudXNyPC9Mb2FkRGF0YT4NCiAgPEZpbGVzPg0KICAgIDxGaWxlPmRlbW93ZWJzaG9wc2NyaXB0LnVzcjwvRmlsZT4NCiAgPC9GaWxlcz4NCiAgPE1vZGlmaWVkPjIwMjUtMTItMTBUMTQ6MDk6MzEuNzM1ODc2MiswNTozMDwvTW9kaWZpZWQ+DQo8L1BlcnNpc3RlbmNlVG9rZW4+
+	EndProjectSection
+	ProjectSection(ExpandInVugen) = Data
+		Value = True
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		CAFCC270-BEF5-4B14-BF1B-CA458E5301E2.Debug|Any CPU.Build.0 = Debug|Any CPU
+		CAFCC270-BEF5-4B14-BF1B-CA458E5301E2.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		CAFCC270-BEF5-4B14-BF1B-CA458E5301E2.Release|Any CPU.Build.0 = Release|Any CPU
+		CAFCC270-BEF5-4B14-BF1B-CA458E5301E2.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

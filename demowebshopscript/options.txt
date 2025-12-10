@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Administrator\Desktop\LoadRunner Assessment\demowebshopscript1
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\administrator\desktop\loadrunner assessment\demowebshopscript1\\logfile.log
+c:\users\administrator\desktop\loadrunner assessment\demowebshopscript1\\combined_demowebshopscript1.c
+c:\users\administrator\desktop\loadrunner assessment\demowebshopscript1\\pre_cci.c

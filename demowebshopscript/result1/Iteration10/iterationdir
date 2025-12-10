@@ -1,0 +1,12 @@
+[Search]
+SnapshotIndex=I10_Search
+[Logout]
+SnapshotIndex=I10_Logout
+[Register]
+SnapshotIndex=I10_Register
+[Login]
+SnapshotIndex=I10_Login
+[AddToCart]
+SnapshotIndex=I10_AddToCart
+[vuser_end]
+SnapshotIndex=I10_vuser_end

@@ -1,0 +1,10 @@
+[Search]
+SnapshotIndex=I4_Search
+[Logout]
+SnapshotIndex=I4_Logout
+[Register]
+SnapshotIndex=I4_Register
+[AddToCart]
+SnapshotIndex=I4_AddToCart
+[Login]
+SnapshotIndex=I4_Login

@@ -1,0 +1,22 @@
+POST /register HTTP/1.1
+Host: demowebshop.tricentis.com
+Connection: keep-alive
+Content-Length: 266
+Cache-Control: max-age=0
+sec-ch-ua: "Google Chrome";v="113", "Chromium";v="113", "Not-A.Brand";v="24"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+Origin: https://demowebshop.tricentis.com
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: https://demowebshop.tricentis.com/register
+Accept-Encoding: gzip, deflate, br
+Accept-Language: en-GB,en;q=0.9
+Cookie: Nop.customer=e874a862-3705-4693-9e2a-79ada1268fda; ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __utma=78382081.383025879.1765355002.1765355002.1765355002.1; __utmc=78382081; __utmz=78382081.1765355002.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); __utmt=1; __RequestVerificationToken=-5sDp-RTTKdx991LZdHe02qhJOED_cl3HJVdTR9jVREug4bjUFpKSt1FhTH8W7otTo6TkcxU1fAq0PaBY33iSfclylKGiY6K6TRBVvU2FOI1; __utmb=78382081.2.10.1765355002
+

@@ -1,0 +1,7 @@
+"{\"entries\":[{\"http_response_code\":200,\"network_changed\":false,\"protocol\":\"HTTPS\",\"r"
+"equest_age_ms\":67925,\"request_elapsed_ms\":1921,\"sample_rate\":0.05,\"server_ip\":\"142.250"
+".77.104:443\",\"status\":\"ok\",\"url\":\"https://ssl.google-analytics.com/ga.js\",\"was_proxi"
+"ed\":false},{\"http_response_code\":200,\"network_changed\":false,\"protocol\":\"HTTPS\",\"req"
+"uest_age_ms\":65722,\"request_elapsed_ms\":467,\"sample_rate\":0.05,\"server_ip\":\"142.250.77"
+".104:443\",\"status\":\"ok\",\"url\":\"https://ssl.google-analytics.com/\",\"was_proxied\":fal"
+"se}],\"reporter\":\"chrome\"}"

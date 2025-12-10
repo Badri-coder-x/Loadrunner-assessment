@@ -1,0 +1,9 @@
+Start auto log messages stack - Iteration 4.	[MsgId: MMSG-10545]
+AddToCart.c(11): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000172_build-your-own-cheap-computer_80.jpeg" in HTML "https://demowebshop.tricentis.com/cart"  	[MsgId: MMSG-26659]
+AddToCart.c(11): web_url("cart") was successful, 13584 body bytes, 975 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(21): web_submit_data("cart_2") started  	[MsgId: MMSG-26355]
+AddToCart.c(21): Redirecting "https://demowebshop.tricentis.com/cart" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(21): To location "https://demowebshop.tricentis.com/login/checkoutasguest?returnUrl=%2Fcart"  	[MsgId: MMSG-26693]
+AddToCart.c(21): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/login/checkoutasguest?returnUrl=%2Fcart"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+

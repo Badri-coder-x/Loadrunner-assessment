@@ -1,0 +1,10 @@
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000201_build-your-own-expensive-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000204_simple-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): web_url("logout") was successful, 35039 body bytes, 942 header bytes  	[MsgId: MMSG-26386]
+Logout.c(19): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Logout.c(19): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Logout.c(21): web_custom_request("upload") started  	[MsgId: MMSG-26355]
+Logout.c(21): Error -27760: Request "https://beacons.gcp.gvt2.com/domainreliability/upload" failed  	[MsgId: MERR-27760]
+End auto log messages stack.	[MsgId: MMSG-10544]
+

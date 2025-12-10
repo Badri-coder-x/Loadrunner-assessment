@@ -1,0 +1,10 @@
+[Search]
+SnapshotIndex=I8_Search
+[Logout]
+SnapshotIndex=I8_Logout
+[Register]
+SnapshotIndex=I8_Register
+[AddToCart]
+SnapshotIndex=I8_AddToCart
+[Login]
+SnapshotIndex=I8_Login
